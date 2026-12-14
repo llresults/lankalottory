@@ -1,0 +1,151 @@
+[
+ {
+  "slug": "mahajana-sampatha",
+  "name": "Mahajana Sampatha",
+  "name_si": "මහජන සම්පත",
+  "org": "NLB",
+  "color": "#ffb020"
+ },
+ {
+  "slug": "govisetha",
+  "name": "Govisetha",
+  "name_si": "ගොවිසෙත",
+  "org": "NLB",
+  "color": "#5dffa6",
+  "aliases": [
+   "Govi Setha",
+   "ගොවි සෙත"
+  ]
+ },
+ {
+  "slug": "mega-power",
+  "name": "Mega Power",
+  "name_si": "මෙගා පවර්",
+  "org": "NLB",
+  "color": "#ff6b9a"
+ },
+ {
+  "slug": "dhana-nidhanaya",
+  "name": "Dhana Nidhanaya",
+  "name_si": "ධන නිධානය",
+  "org": "NLB",
+  "color": "#29d3ff"
+ },
+ {
+  "slug": "handahana",
+  "name": "Handahana",
+  "name_si": "හඳහන",
+  "org": "NLB",
+  "color": "#c79bff"
+ },
+ {
+  "slug": "ada-sampatha",
+  "name": "Ada Sampatha",
+  "name_si": "අද සම්පත",
+  "org": "NLB",
+  "color": "#ff9f5a"
+ },
+ {
+  "slug": "nlb-jaya",
+  "name": "NLB Jaya",
+  "name_si": "එන්එල්බී ජය",
+  "org": "NLB",
+  "color": "#7aa2ff",
+  "aliases": [
+   "Jaya"
+  ]
+ },
+ {
+  "slug": "suba-dawasak",
+  "name": "Suba Dawasak",
+  "name_si": "සුබ දවසක්",
+  "org": "NLB",
+  "color": "#ffd24a",
+  "aliases": [
+   "Subadawasak",
+   "Suba Dawasaka"
+  ]
+ },
+ {
+  "slug": "ayubo",
+  "name": "Ayubo",
+  "name_si": "ආයුබෝ",
+  "org": "NLB",
+  "color": "#4ad8b0"
+ },
+ {
+  "slug": "shanida",
+  "name": "Shanida",
+  "name_si": "ශනිදා",
+  "org": "DLB",
+  "color": "#ff9f5a",
+  "dlb_id": 1,
+  "aliases": [
+   "Saturday Fortune"
+  ]
+ },
+ {
+  "slug": "lagna-wasana",
+  "name": "Lagna Wasana",
+  "name_si": "ලග්න වාසනා",
+  "org": "DLB",
+  "color": "#7aa2ff",
+  "dlb_id": 2
+ },
+ {
+  "slug": "super-ball",
+  "name": "Super Ball",
+  "name_si": "සුපර් බෝල්",
+  "org": "DLB",
+  "color": "#ff5a5a",
+  "dlb_id": 3
+ },
+ {
+  "slug": "ada-kotipathi",
+  "name": "Ada Kotipathi",
+  "name_si": "අද කෝටිපති",
+  "org": "DLB",
+  "color": "#ffd24a",
+  "dlb_id": 11
+ },
+ {
+  "slug": "kapruka",
+  "name": "Kapruka",
+  "name_si": "කප්රුක",
+  "org": "DLB",
+  "color": "#4ad8b0",
+  "dlb_id": 12
+ },
+ {
+  "slug": "sasiri",
+  "name": "Sasiri",
+  "name_si": "සසිරි",
+  "org": "DLB",
+  "color": "#e58cff",
+  "dlb_id": 13
+ },
+ {
+  "slug": "supiri-dhana-sampatha",
+  "name": "Supiri Dhana Sampatha",
+  "name_si": "සුපිරි ධන සම්පත",
+  "org": "DLB",
+  "color": "#6ee7ff",
+  "dlb_id": 17
+ },
+ {
+  "slug": "jaya-sampatha",
+  "name": "Jaya Sampatha",
+  "name_si": "ජය සම්පත",
+  "org": "DLB",
+  "color": "#a3e635",
+  "dlb_id": 18
+ },
+ {
+  "slug": "waasi",
+  "name": "Waasi",
+  "name_si": "වාසි",
+  "org": "DLB",
+  "color": "#f59e0b",
+  "dlb_id": 19
+ }
+]

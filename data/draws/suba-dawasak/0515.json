@@ -1,0 +1,30 @@
+{
+ "lottery": "suba-dawasak",
+ "draw_no": "0515",
+ "date": "2026-12-12",
+ "numbers": [
+  "VIRGO",
+  "21",
+  "27",
+  "63"
+ ],
+ "extras": [
+  {
+   "label": "Promotional No. 1",
+   "values": [
+    "3",
+    "1",
+    "4",
+    "0"
+   ]
+  },
+  {
+   "label": "Promotional No. 2",
+   "values": [
+    "1",
+    "4",
+    "0"
+   ]
+  }
+ ]
+}
