@@ -1,0 +1,41 @@
+name: Update results and deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "30 13,14,15,16,17 * * *"
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch new results
+        run: python scraper/scrape.py
+        continue-on-error: true
+      - name: Save new data to the repo
+        run: |
+          git config user.name "results-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data assets/logos
+          git diff --cached --quiet || (git commit -m "Add new draw results" && git push)
+      - name: Build site
+        run: python build.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4
